@@ -1,0 +1,11 @@
+# Python template (from GitHub's Python .gitignore)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Atlas generated files (created when you test in a project)
+.atlas/
